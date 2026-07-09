@@ -1,0 +1,29 @@
+{
+  "stage_id": "1013R_R223N_P1_PROCESS_READABILITY_STRUCTURING",
+  "source_stage_id": "1013R_R223N_CROSS_SAMPLE_CLASSROOM_EVENT_EXPANSION_VALIDATION",
+  "created_at_utc": "2026-07-09T10:30:45.340181+00:00",
+  "change_type": "teacher_default_process_readability_structuring_only",
+  "files": [
+    "R223N_P1_teacher_default_reading_draft_v2.md",
+    "R223N_P1_teacher_default_reading_draft_v2.html",
+    "R223N_P1_teacher_default_reading_draft_v2_screenshot.png",
+    "R223N_P1_browser_smoke_result.json",
+    "R223N_P1_process_readability_rules.md",
+    "R223N_P1_before_after_compare_with_R223N.md",
+    "R223N_P1_report.md",
+    "validate_1013R_R223N_P1_process_readability_structuring.py",
+    "validate_1013R_R223N_P1_process_readability_structuring_result.json",
+    "PACKAGE_MANIFEST.json",
+    "README_FOR_GPT_REVIEW.md"
+  ],
+  "boundary": {
+    "preview_only": true,
+    "teacher_confirmed": false,
+    "formal_apply_allowed": false,
+    "r97b_modified": false,
+    "ui_modified": false,
+    "runtime_connected": false,
+    "provider_model_connected": false,
+    "database_written": false
+  }
+}
